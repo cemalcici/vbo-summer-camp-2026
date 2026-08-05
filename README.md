@@ -2,6 +2,8 @@
 
 Bu depo (repository), Veri Bilimi Okulu (VBO) 2026 Yaz Kampı kapsamında Pandas kütüphanesi kullanılarak gerçekleştirilen veri analizi pratik ve ödev dosyalarını içermektedir. Projede, Kaggle üzerinde yer alan **Brezilya E-Ticaret Veri Seti (Olist)** kullanılmıştır.
 
+**Sunum adresi:** https://cemalcici.github.io/vbo-summer-camp-2026-presentation/
+
 ## Proje Amacı ve İçerik
 
 Çalışmalar kapsamında, e-ticaret verileri üzerinden sipariş alışkanlıkları, teslimat süreleri, eyalet bazlı analizler ve gelir optimizasyonu gibi gerçek dünya senaryolarına yönelik analizler yapılmıştır.
